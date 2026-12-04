@@ -63,9 +63,17 @@ See README.md for the stack, deploy workflow and DNS.
   for other entrepreneurs. The owner took the $500 price and the "set up in
   1 week" line off the site: don't show prices or timelines unless the owner
   asks. Don't add claims about competitors' prices.
-- Planned, not yet on the site: a $19.99 guide (the owner's "map to the
-  business service puzzle"). Needs its name and a payment link (e.g. a
-  GoHighLevel order form) from the owner before it goes up.
+- Offer (owner, Dec 2026; laid out on the Miro "Offer Structure" board,
+  https://miro.com/app/board/uXjVH5tv4AA=/, "East Consulting LLC: what each
+  offer really earns"). The automation back office is the main product:
+  - "The Map", $19.99: the owner's guide to building the full GoHighLevel
+    back office, plus forming the business through Bizee (bizee.com, the
+    third-party formation platform the owner uses).
+  - Done-for-you formation through Bizee: $250, done in 3 days (state fee
+    paid by the client).
+  - Done-for-you automation: was $500; owner to confirm.
+  Not on the website yet: The Map needs a payment link (e.g. a GoHighLevel
+  order form). Prices stay off the site unless the owner asks.
 - Book a Consultation (`/book`) follows the GHL booking page
   (sites.leadconnectorhq.com/preview/CG8gYc0iFxmcTJb3T4KN): a white card with
   the owner's GoHighLevel form (ID tDLheLWGJli1VwLbzgLi, embedded with GHL's
