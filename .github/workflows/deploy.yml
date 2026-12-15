@@ -36,6 +36,15 @@ jobs:
       # `pnpm build` also writes a real index.html for every page, 404.html,
       # sitemap.xml and robots.txt (scripts/seo-pages.mjs).
 
+      # Opens each page in a browser and saves its finished text into its
+      # HTML file, so AI tools (Claude, ChatGPT) and search engines can read
+      # it, and writes llms.txt. Visitors see no difference.
+      - name: Save each page's text into its HTML, so AI tools can read it
+        run: |
+          node scripts/prerender.mjs dist/public --site https://www.eastconsultingllc.com \
+            --llms scripts/llms-intro.md \
+            $(node -e 'console.log(require("./client/src/lib/seo.json").pages.map(p=>p.path).join(" "))')
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/public
