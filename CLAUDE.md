@@ -131,6 +131,10 @@ See README.md for the stack, deploy workflow and DNS.
   pages, not "not found"), a `noindex` 404.html, `sitemap.xml` and `robots.txt`.
   Add new pages to seo.json. Business details for Google (name, address,
   phone, email) are in the JSON-LD block in `client/index.html`; keep them in
-  step with `site.ts`. Old credit-era results on Google come from Google's
+  step with `site.ts`. On GitHub, after the build, `scripts/prerender.mjs`
+  opens each seo.json page in a browser and saves its finished text into its
+  HTML file (so AI tools like Claude and ChatGPT can read the pages), and
+  writes `llms.txt` from `scripts/llms-intro.md`; keep that intro to business
+  formation and automation only. Old credit-era results on Google come from Google's
   cache / Google Business Profile, not the site: fix them in Search Console
   and the Business Profile.
